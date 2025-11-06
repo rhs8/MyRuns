@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@android:color/white">
+
+    <!-- Input Type -->
+    <TextView
+        android:id="@+id/text_input_type"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Input Type"
+        android:textColor="#8A8A8A"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp"
+        android:layout_marginStart="8dp" />
+
+    <Spinner
+        android:id="@+id/spinner_input_type"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="16dp"
+        android:spinnerMode="dropdown" />
+
+    <!-- Activity Type -->
+    <TextView
+        android:id="@+id/text_activity_type"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Activity Type"
+        android:textColor="#8A8A8A"
+        android:textSize="14sp"
+        android:layout_marginStart="8dp" />
+
+    <Spinner
+        android:id="@+id/spinner_activity_type"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="32dp"
+        android:spinnerMode="dropdown" />
+
+    <!-- Start Button -->
+    <Button
+        android:id="@+id/button_start"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="START"
+        android:textColor="@android:color/black"
+        android:textStyle="bold"
+        android:stateListAnimator="@null"
+        android:backgroundTint="#D6D6D6"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>
+
+
+
+
